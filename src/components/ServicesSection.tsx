@@ -165,7 +165,7 @@ const ServicesSection = () => {
         <div className="text-center mt-12">
           <Button variant="default" size="lg" asChild>
             <a
-              href="https://wa.me/553231980374"
+              href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ10baEhf2nfYpW2ekiKDw0qe5z_NCfTWJVTiWxzGMgfiazjT929J3HWw0iTm09Qo7cWhZJbFSTT"
               target="_blank"
               rel="noopener noreferrer"
             >
